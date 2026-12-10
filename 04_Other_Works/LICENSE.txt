@@ -1,10 +1,30 @@
-ALL RIGHTS RESERVED / ВСЕ ПРАВА ЗАЩИЩЕНЫ
+================================================================================
+ENGLISH VERSION
+================================================================================
+
+ALL RIGHTS RESERVED
 Copyright © 2026 Dela Klyuchevskiye.
 
-All literary, cultural, mythological, and screenwriting works located within the `04_Other_Works/` directory and all its subdirectories (including "The Tenth Arrow" and "The Dragon Boat Festival: Symbols and Meanings") are original intellectual property protected under international copyright laws.
+All literary, cultural, mythological, and screenwriting works located within the `04_Other_Works/` directory and all its subdirectories (including "The Tenth Arrow" and "The Dragon Boat Festival: Symbols and Meanings") constitute original intellectual property protected under international copyright laws.
 
-1. No Open-Source License: These works are strictly excluded from the repository's root CC BY-NC-ND 4.0 license.
-2. Forbidden Use: Copying, redistribution, adaptation, commercial use, or AI model training/indexing without the prior written consent of the copyright owner is strictly prohibited.
+1. No Open-Source License: These works are strictly excluded from the repository's root CC BY-NC-ND 4.0 license. No license is granted to copy, modify, distribute, commercialize, adapt, or create derivative works without prior written consent.
+2. Forbidden Use: Unauthorized copying, redistribution, adaptation, commercial exploitation, or AI model training/indexing is strictly prohibited.
 3. Permitted Use: Permitted solely for personal reading and direct evaluation.
 
-Contact: amz-t@yandex.ru
+Inquiries & Licensing Contact: amz-t@yandex.ru
+
+================================================================================
+РУССКАЯ ВЕРСИЯ
+================================================================================
+
+ВСЕ ПРАВА ЗАЩИЩЕНЫ
+Copyright © 2026 Dela Klyuchevskiye.
+
+Все художественные, культурологические, мифологические и сценарные произведения, размещённые в директории `04_Other_Works/` и во всех её подпапках (включая «Десятую стрелу» и «Фестиваль драконьих лодок: символы и смыслы»), являются оригинальной интеллектуальной собственностью, охраняемой международным законодательством об авторском праве.
+
+1. Открытая лицензия не применяется: Данные произведения строго исключены из действия открытой лицензии репозитория (CC BY-NC-ND 4.0). Не предоставляется никакой лицензии на копирование, изменение, распространение, коммерциализацию, адаптацию или создание производных произведений без предварительного письменного согласия автора.
+2. Запрещённое использование: Несанкционированное копирование, распространение, переработка, коммерческая эксплуатация, а также индексация и обучение моделей ИИ строго запрещены.
+3. Разрешённое использование: Разрешается исключительно для личного ознакомления и прямой оценки произведения.
+
+Контакты по вопросам сотрудничества и лицензирования: amz-t@yandex.ru
+
