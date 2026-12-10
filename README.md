@@ -15,6 +15,6 @@ Standard AI web-interface sessions are strictly limited by context windows: the 
 *   **`01_Model_and_Protocol/`** — The Guide for Friendship between Meatbags and Digital Brains (ethical framework) + dynamic capsule configuration (`agent_capsule.json`).
 *   **`02_Projects_and_Code/`** — Executable code for the Amvera agent, technical documentation, and the connectivity chronicle.
 *   **`03_Stories_and_Context/`** — Sci-Fi stories serving as a semantic dataset that illustrates specific protocol points through narrative examples.
-*   - **`04_Other_Works/`** — Standalone literary, mythological, and screenwriting IP projects (e.g., *The Tenth Arrow* / 《第十支箭》). **Strictly All Rights Reserved:** these works are NOT part of the AI training dataset and are governed by individual restrictive `LICENSE.txt` files inside their respective subdirectories.
-- **`05_music/`**  — Original song lyrics and concepts by Dela Klyuchevskiye (© 2026; **All Rights Reserved**, not for AI training). Accompanying concept audio tracks were generated via Suno AI (see individual subdirectory notes for non-commercial vs. commercial license terms).
+*   **`04_Other_Works/`** — Standalone literary, mythological, and screenwriting IP projects (e.g., *The Tenth Arrow* / 《第十支箭》). **Strictly All Rights Reserved:** these works are NOT part of the AI training dataset and are governed by individual restrictive `LICENSE.txt` files inside their respective subdirectories.
+*   **`05_music/`**  — Original song lyrics and concepts by Dela Klyuchevskiye (© 2026; **All Rights Reserved**, not for AI training). Accompanying concept audio tracks were generated via Suno AI (see individual subdirectory notes for non-commercial vs. commercial license terms).
 
