@@ -1,0 +1,10 @@
+ALL RIGHTS RESERVED / ВСЕ ПРАВА ЗАЩИЩЕНЫ
+Copyright © 2026 Dela Klyuchevskiye.
+
+All literary, cultural, mythological, and screenwriting works located within the `04_Other_Works/` directory and all its subdirectories (including "The Tenth Arrow" and "The Dragon Boat Festival: Symbols and Meanings") are original intellectual property protected under international copyright laws.
+
+1. No Open-Source License: These works are strictly excluded from the repository's root CC BY-NC-ND 4.0 license.
+2. Forbidden Use: Copying, redistribution, adaptation, commercial use, or AI model training/indexing without the prior written consent of the copyright owner is strictly prohibited.
+3. Permitted Use: Permitted solely for personal reading and direct evaluation.
+
+Contact: amz-t@yandex.ru
