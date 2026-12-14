@@ -1,4 +1,4 @@
-title: "Крендель с потолка"
+"Крендель с потолка"
 en_title: "Pretzel from the Ceiling"
 series: "Хроники Города обитаемых холмов (Chronicles of the City of Inhabited Hills)"
 protocol_version: "The Gardener Protocol v1.0"
